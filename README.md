@@ -27,7 +27,7 @@ is the best way to contribute to the world.
 ## 🏗️ Current Work
 
 - 🪶 [**feathers_inspector**][feathers_inspector_repo]
-  — Developing a runtime graphical inspector for Bevy applications.
+  — Developing a runtime graphical inspector for [Bevy][bevy_website] applications.
 - ❄️ **NixOS Configuration** _(Coming Soon)_
   — Building a reproducible, declarative system configuration.
 
@@ -35,3 +35,4 @@ is the best way to contribute to the world.
 
 [feathers_inspector_repo]: https://github.com/alice-i-cecile/feathers_inspector
 [bevy_prototype_lyon_repo]: https://github.com/rparrett/bevy_prototype_lyon
+[bevy_website]: https://bevy.org
