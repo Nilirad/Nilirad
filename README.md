@@ -30,7 +30,7 @@ is the best way to contribute to the world.
 ## 🔧 Tech Stack
 
 - **Languages:** Rust, Go, Nix
-- **Libraries/Frameworks:** Axum, Bevy, Tokio, 
+- **Libraries/Frameworks:** Axum, Bevy, SQLx, Tokio
 - **Environment:** NixOS, Zed
 
 <!-- LINKS -->
